@@ -36,7 +36,8 @@ Python (pandas, seaborn), SQL (SQLite), Power BI
 Note: these results show associations, not proven causes.
 
 ## Files
-- [HR-Attrition-Clean.csv](HR-Attrition-Clean.csv): cleaned data
-- [HR-Attrition-EDA.ipynb](HR-Attrition-EDA.ipynb): analysis notebook
-- [hr_analysis.sql](hr_analysis.sql): SQL queries
-- [file.pbix](file.pbix): Power BI dashboard
+## Files
+- [HR-Attrition-Clean.csv](https://github.com/M39718fgaere/hr-attrition-analysis12/blob/main/HR-Attrition-Clean.csv): cleaned data
+- [HR-Attrition-EDA.ipynb](https://github.com/M39718fgaere/hr-attrition-analysis12/blob/main/HR-Attrition-EDA.ipynb): analysis notebook
+- [hr_analysis.sql](https://github.com/M39718fgaere/hr-attrition-analysis12/blob/main/hr_analysis.sql): SQL queries
+- [file.pbix](https://github.com/M39718fgaere/hr-attrition-analysis12/blob/main/file.pbix): Power BI dashboard
