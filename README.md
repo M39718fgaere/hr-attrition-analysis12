@@ -37,6 +37,6 @@ Note: these results show associations, not proven causes.
 
 ## Files
 - [HR-Attrition-Clean.csv](HR-Attrition-Clean.csv): cleaned data
-- [HR Attrition EDA.ipynb](HR%20Attrition%20EDA.ipynb): analysis notebook
+- [HR-Attrition-EDA.ipynb](HR-Attrition-EDA.ipynb): analysis notebook
 - [hr_analysis.sql](hr_analysis.sql): SQL queries
 - [file.pbix](file.pbix): Power BI dashboard
