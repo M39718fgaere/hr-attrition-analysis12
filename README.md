@@ -41,4 +41,4 @@ Note: these results show associations, not proven causes.
 - [HR-Attrition-EDA.ipynb](https://github.com/M39718fgaere/hr-attrition-analysis12/blob/main/HR-Attrition-EDA.ipynb): analysis notebook
 - [hr_analysis.sql](https://github.com/M39718fgaere/hr-attrition-analysis12/blob/main/hr_analysis.sql): SQL queries
 - [file.pbix](https://github.com/M39718fgaere/hr-attrition-analysis12/blob/main/file.pbix): Power BI dashboard
-- [HR_Attrition_Excel_Dashboard.xlsx](https://github.com/M39718fgaere/hr-attrition-analysis12/blob/main/HR%20Attrition%20Excel%20Dashboard.xlsx): Excel dashboard
+- [HR_Attrition_Excel_Dashboard.xlsx](https://github.com/M39718fgaere/hr-attrition-analysis12/blob/main/HR_Attrition_Excel_Dashboard.xlsx): Excel dashboard
